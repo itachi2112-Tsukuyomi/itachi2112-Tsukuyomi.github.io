@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-01T11:14:58.916Z",
+  "updatedAt": "2026-12-02T09:04:37.909Z",
   "platforms": {
     "leetcode": {
       "handle": "itachi_uchiha_2112",
       "solved": 255,
-      "easy": 135,
-      "medium": 112,
+      "easy": 134,
+      "medium": 113,
       "hard": 8,
       "ranking": 656587,
       "contestRating": null,
       "contests": null,
       "topPercentage": null,
       "source": "leetcode.com/graphql",
-      "fetchedAt": "2026-12-01T11:14:58.916Z"
+      "fetchedAt": "2026-12-02T09:04:37.909Z"
     },
     "gfg": {
       "handle": "chandakhq33g",
