@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T05:41:59.542Z",
+  "updatedAt": "2026-12-14T23:31:53.146Z",
   "platforms": {
     "leetcode": {
       "handle": "itachi_uchiha_2112",
@@ -7,26 +7,26 @@
       "easy": 134,
       "medium": 117,
       "hard": 8,
-      "ranking": 647019,
+      "ranking": 647360,
       "contestRating": null,
       "contests": null,
       "topPercentage": null,
       "source": "leetcode.com/graphql",
-      "fetchedAt": "2026-12-13T15:03:31.209Z"
+      "fetchedAt": "2026-12-14T23:31:53.146Z"
     },
     "gfg": {
       "handle": "chandakhq33g",
-      "solved": 47,
-      "codingScore": 168,
-      "instituteRank": 406,
+      "solved": 49,
+      "codingScore": 174,
+      "instituteRank": 398,
       "streak": 0,
       "source": "authapi.geeksforgeeks.org",
       "school": 0,
       "basic": 4,
-      "easy": 10,
-      "medium": 30,
+      "easy": 11,
+      "medium": 31,
       "hard": 3,
-      "fetchedAt": "2026-12-14T05:41:59.542Z"
+      "fetchedAt": "2026-12-14T23:31:53.146Z"
     },
     "hackerrank": {
       "handle": "chandakhitesh77",
